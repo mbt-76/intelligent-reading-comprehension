@@ -1,0 +1,22 @@
+# Large model files (>100MB) - download separately
+models/model_a/traditional/rf.pkl
+models/model_a/traditional/rf_w2v.pkl
+models/model_b/traditional/distractor_rf.pkl
+
+# Large data
+data/raw/train.csv
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+*.swp
+
+# IDE
+.vscode/
+.idea/
