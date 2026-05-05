@@ -1,0 +1,17 @@
+{
+  "feature_names": [
+    "tfidf_cos_q_art",
+    "tfidf_cos_a_art",
+    "w2v_cos_q_art",
+    "w2v_cos_a_art",
+    "answer_in_article",
+    "answer_token_overlap",
+    "q_len",
+    "a_len",
+    "has_wh",
+    "has_blank",
+    "content_overlap",
+    "article_coverage",
+    "q_specificity"
+  ]
+}
