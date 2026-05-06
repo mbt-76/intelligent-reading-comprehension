@@ -1,0 +1,16 @@
+{
+  "feature_names": [
+    "tfidf_cos_cand_correct",
+    "tfidf_cos_cand_question",
+    "tfidf_cos_cand_article",
+    "w2v_cos_cand_correct",
+    "w2v_cos_cand_question",
+    "w2v_cos_cand_article",
+    "char_overlap_correct",
+    "len_diff_correct",
+    "in_article_freq",
+    "cand_token_len",
+    "jaccard_cand_correct"
+  ],
+  "winner": "RF"
+}
