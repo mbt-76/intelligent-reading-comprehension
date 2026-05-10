@@ -1,0 +1,3 @@
+split,precision_at_3,top1_acc,n_questions
+val,0.5754,0.3574,968
+test,0.5723,0.3476,961

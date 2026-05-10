@@ -1,0 +1,4 @@
+split,ranker,precision,recall_strict,recall_loose,f1_strict,f1_loose,plausibility,bleu1,diversity,n_questions
+val,LR,1.0,0.036,0.0714,0.0695,0.1332,1.0,0.1078,0.5337,1000
+val,RF,1.0,0.039,0.0854,0.0751,0.1573,1.0,0.139,0.6574,1000
+test,RF,1.0,0.0521,0.0948,0.099,0.1731,1.0,0.1564,0.6518,1000

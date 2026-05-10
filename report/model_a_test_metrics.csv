@@ -1,0 +1,5 @@
+model,binary_acc,macro_f1,mcq_acc,em,train_time_s
+LR (test),0.75,0.4286,0.2792,0.2792,n/a
+SVM (test),0.75,0.4286,0.3313,0.3313,n/a
+RF (test),0.7509,0.45,0.3438,0.3438,n/a
+Ensemble (test),0.75,0.4286,0.353,0.353,n/a
